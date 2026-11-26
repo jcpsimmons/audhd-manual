@@ -1,6 +1,8 @@
 # Living with AuDHD
 
-**[Start with one part of the day](START-HERE.md)** if meals keep getting missed, starting a task takes more energy than doing it, or a workday leaves nothing for the evening. **[Read the short supporter guide](SUPPORTERS.md)** if you are helping someone else.
+**[Download the digital manual (PDF)](https://raw.githubusercontent.com/jcpsimmons/audhd-manual/master/AuDHD-manual.pdf)** or **[read the reflowable text edition](MANUAL.md)**. Pick a situation like "I can't start" or "I'm overloaded" to jump straight to one thing you can try.
+
+For a shorter read, open [three everyday examples](START-HERE.md) or the [supporter guide](SUPPORTERS.md). The topic reviews below hold the longer explanations and source data.
 
 *AuDHD* is a community term for the experience of being autistic and having attention-deficit/hyperactivity disorder (ADHD). This public research collection is for adults managing their own lives, including adults who use support. It draws on international evidence and identifies US routes to care and accommodations. The first research edition covers material available through **November 26, 2026**.
 
@@ -38,4 +40,4 @@ The ten topic chapters and comparison of published reviews draw on **128 distinc
 - **[Screening decisions](methods/title-screen.md).** Every one of the 159 adult-title hits received a decision and a reason. A separate search for *AuDHD* found 23 records. Four records appeared in both screens, giving **178 distinct records screened**. [Title decisions](data/title-screen.csv) and [AuDHD-term decisions](methods/term-screen.md)
 - **[How the review was done](methods/review.md).** The population labels, inclusion decisions and limits explain what each finding supports. A separate [comparison of published reviews](review/research-syntheses.md) explains why sample size, age and the outcome measured can change the answer.
 
-This is the research edition of a manual in development. It includes AI-assisted evidence extraction and source checks. Independent clinical and community review of the handbook is still pending.
+The first reader edition draws on AI-assisted evidence extraction and source checks. Independent clinical and community review is pending.
