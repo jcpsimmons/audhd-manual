@@ -1,0 +1,77 @@
+{
+  "database": "Europe PMC",
+  "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "started_utc": "2026-11-26T22:15:41+00:00",
+  "finished_utc": "2026-11-26T22:16:09+00:00",
+  "inclusive_cutoff": "2026-11-26",
+  "request_parameters": {
+    "format": "json",
+    "resultType": "lite",
+    "synonym": "false",
+    "sort": "P_PDATE_D desc",
+    "pageSize": 250
+  },
+  "paging": "cursorMark=* followed by nextCursorMark until the reported count is reached",
+  "queries": {
+    "title": {
+      "query": "(((TITLE:autis* OR TITLE:Asperger* OR TITLE:ASD) AND (TITLE:ADHD OR TITLE:\"attention deficit hyperactivity\" OR TITLE:\"attention-deficit/hyperactivity disorder\" OR TITLE:\"attention deficit disorder\" OR TITLE:\"hyperkinetic disorder\")) OR TITLE:AuDHD) AND (TITLE:adult* OR TITLE:\"college student\" OR TITLE:\"college students\" OR TITLE:\"university student\" OR TITLE:\"university students\") AND FIRST_PDATE:[1800-01-01 TO 2026-11-26] AND FIRST_IDATE:[1800-01-01 TO 2026-11-26]",
+      "started_utc": "2026-11-26T22:15:41+00:00",
+      "finished_utc": "2026-11-26T22:15:44+00:00",
+      "api_version": "6.9",
+      "reported_hits": 159,
+      "retrieved": 159,
+      "page_lengths": [
+        159
+      ]
+    },
+    "daily_life": {
+      "query": "(((TITLE_ABS:autis* OR TITLE_ABS:Asperger* OR TITLE_ABS:ASD) AND (TITLE_ABS:ADHD OR TITLE_ABS:\"attention deficit hyperactivity\" OR TITLE_ABS:\"attention-deficit/hyperactivity disorder\" OR TITLE_ABS:\"attention deficit disorder\" OR TITLE_ABS:\"hyperkinetic disorder\")) OR TITLE_ABS:AuDHD) AND (TITLE_ABS:adult* OR TITLE_ABS:\"college student\" OR TITLE_ABS:\"college students\" OR TITLE_ABS:\"university student\" OR TITLE_ABS:\"university students\") AND (TITLE_ABS:\"daily life\" OR TITLE_ABS:\"daily living\" OR TITLE_ABS:everyday OR TITLE_ABS:\"executive function\" OR TITLE_ABS:\"executive functions\" OR TITLE_ABS:\"executive functioning\" OR TITLE_ABS:\"executive dysfunction\" OR TITLE_ABS:\"self-management\" OR TITLE_ABS:\"quality of life\" OR TITLE_ABS:\"time management\" OR TITLE_ABS:camouflag* OR TITLE_ABS:masking OR TITLE_ABS:burnout OR TITLE_ABS:fatigue OR TITLE_ABS:overload OR TITLE_ABS:sleep OR TITLE_ABS:sensory OR TITLE_ABS:interocept* OR TITLE_ABS:feeding OR TITLE_ABS:eating OR TITLE_ABS:employment OR TITLE_ABS:workplace OR TITLE_ABS:accommodation* OR TITLE_ABS:relationship* OR TITLE_ABS:healthcare OR TITLE_ABS:\"health care\" OR TITLE_ABS:\"self-care\" OR TITLE_ABS:medicat* OR TITLE_ABS:pharmacotherap* OR TITLE_ABS:psychotherap* OR TITLE_ABS:\"cognitive behavioral therapy\" OR TITLE_ABS:\"cognitive behavioural therapy\" OR TITLE_ABS:intervention* OR TITLE_ABS:depression OR TITLE_ABS:anxiety OR TITLE_ABS:\"emotion regulation\" OR TITLE_ABS:support*) AND FIRST_PDATE:[1800-01-01 TO 2026-11-26] AND FIRST_IDATE:[1800-01-01 TO 2026-11-26]",
+      "started_utc": "2026-11-26T22:15:44+00:00",
+      "finished_utc": "2026-11-26T22:16:07+00:00",
+      "api_version": "6.9",
+      "reported_hits": 1069,
+      "retrieved": 1069,
+      "page_lengths": [
+        250,
+        250,
+        250,
+        250,
+        69
+      ]
+    },
+    "recent": {
+      "query": "((((TITLE:autis* OR TITLE:Asperger* OR TITLE:ASD) AND (TITLE:ADHD OR TITLE:\"attention deficit hyperactivity\" OR TITLE:\"attention-deficit/hyperactivity disorder\" OR TITLE:\"attention deficit disorder\" OR TITLE:\"hyperkinetic disorder\")) OR TITLE:AuDHD) OR ((((TITLE_ABS:autis* OR TITLE_ABS:Asperger* OR TITLE_ABS:ASD) AND (TITLE_ABS:ADHD OR TITLE_ABS:\"attention deficit hyperactivity\" OR TITLE_ABS:\"attention-deficit/hyperactivity disorder\" OR TITLE_ABS:\"attention deficit disorder\" OR TITLE_ABS:\"hyperkinetic disorder\")) OR TITLE_ABS:AuDHD) AND (TITLE_ABS:AuDHD OR TITLE_ABS:\"co-occurring\" OR TITLE_ABS:\"co-occurrence\" OR TITLE_ABS:cooccur* OR TITLE_ABS:coexist* OR TITLE_ABS:\"co-existing\" OR TITLE_ABS:comorbid* OR TITLE_ABS:\"co-morbid\" OR TITLE_ABS:\"co-morbidity\" OR TITLE_ABS:\"dual diagnosis\" OR TITLE_ABS:\"dual diagnoses\"))) AND (TITLE_ABS:adult* OR TITLE_ABS:\"college student\" OR TITLE_ABS:\"college students\" OR TITLE_ABS:\"university student\" OR TITLE_ABS:\"university students\") AND FIRST_PDATE:[2024-01-01 TO 2026-11-26] AND FIRST_IDATE:[1800-01-01 TO 2026-11-26]",
+      "started_utc": "2026-11-26T22:16:07+00:00",
+      "finished_utc": "2026-11-26T22:16:09+00:00",
+      "api_version": "6.9",
+      "reported_hits": 238,
+      "retrieved": 238,
+      "page_lengths": [
+        238
+      ]
+    }
+  },
+  "query_hits_summed": 1466,
+  "unique_source_ids": 1145,
+  "repeated_across_queries": 321,
+  "additional_ids_collapsed_by_doi": 1,
+  "csv_rows": 1144,
+  "groups_with_multiple_source_ids": {
+    "MED:27392916": [
+      "daily_life"
+    ],
+    "MED:20205989": [
+      "daily_life"
+    ]
+  },
+  "exclusive_query_membership_after_dedup": {
+    "daily_life": 814,
+    "daily_life|recent": 147,
+    "daily_life|recent|title": 56,
+    "daily_life|title": 51,
+    "recent": 24,
+    "recent|title": 11,
+    "title": 41
+  },
+  "csv_sha256": "b1aeca515c8bc5d0b8fe7865381fd8e981b76d15242843e15f569d2638d5a294"
+}
