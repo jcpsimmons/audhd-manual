@@ -24,7 +24,7 @@ The two all-years searches start on January 1, 1800. The queries include histori
 
 **Study status.** The queue includes 147 records from the Europe PMC preprint index and eight patent records. For example, all three searches retrieved a 2026 paper about quitting smoking that names both conditions. The authors describe a planned Cochrane review. Their protocol specifies outcomes but gives no treatment results. [Milne and colleagues](https://pubmed.ncbi.nlm.nih.gov/42910616/).
 
-A record can also be a review, correction, or another report from a previously studied cohort. The discovery search counted metadata records. It did not adjudicate eligibility, appraise risk of bias, verify retractions or pool data. Before using a paper for a manual recommendation, check its publication status, age range, ascertainment of each condition, subgroup size, comparison group and measured outcome.
+A record can also be a review, correction, or another report from a previously studied cohort. The discovery search counted metadata records. The separate [adult-title screen](title-screen.md) reviewed its 159 title hits. Most of the broader queue still awaits screening. Retrieval alone provides no eligibility, risk-of-bias or retraction assessment. Before using a paper for a manual recommendation, check its publication status, age range, ascertainment of each condition, subgroup size, comparison group and measured outcome.
 
 ## Run it again
 

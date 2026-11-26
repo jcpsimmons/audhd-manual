@@ -11,8 +11,8 @@ The search cutoff is **November 26, 2026**. The date a paper first appeared onli
 ## How publications entered the review
 
 1. The broad [database search](search.md) collects citation metadata. A hit earns a place in a reading queue. The query can match a paper that mentions both conditions but studies them separately.
-2. A smaller [literal-term screen](term-screen.md) checks every record returned by a single exact query for the term *AuDHD*. It documents the decision for each record. Much relevant research uses older terminology and lies outside that screen.
-3. Targeted topic searches of PubMed, Europe PMC, journals and source bibliographies look for direct adult evidence, important earlier studies and comparisons. Official agencies, professional guidance and trial registries answer separate questions about access, practice and ongoing work. These targeted searches are selective. Their sources can overlap both searches above.
+2. Two focused screens document a reason for every decision. The [adult-title screen](title-screen.md) covers the 159 title hits in the broad search. The [literal-term screen](term-screen.md) checks every record in a separate exact query for *AuDHD*. Older studies often use other terminology.
+3. Targeted topic searches of PubMed, Europe PMC, journals and source bibliographies look for direct adult evidence, important earlier studies and comparisons. Official agencies, professional guidance and trial registries answer separate questions about access, practice and ongoing work. These targeted searches are selective. Their sources can overlap the searches above.
 4. Each topic reports the relevant population, design, finding and a limitation. Studies could enter through any of these routes. A paper retained for follow-up in a search does not automatically contribute a finding to the [extracted evidence](../data/evidence.csv).
 
 ## What qualifies as evidence here?
@@ -39,9 +39,9 @@ Scope describes who or what a source covers. Study design and limitations descri
 
 The [evidence table](../data/evidence.csv) stores one extraction per source and topic. The [reference library](../data/references.csv) stores one citation per work and links to indexed correction notices where found. Join them using `source_id`. Download the [RIS file](../data/references.ris) to import the citations into a reference manager. The extraction preserves the year and URL used by the topic reviewer. A library record can use a different online or issue year for the same article.
 
-Of the 126 sources with extracted findings or guidance, 31 also match a record in the broad discovery file by exact DOI or PMID. This intersection helps explain why the topic searches matter. A survey may report an ADHD subgroup deep in the article. A US government resource may have neither identifier. The search, screening and extraction totals describe overlapping sets and cannot be added together.
+Of the 128 sources with extracted findings or guidance, 33 also match a record in the broad discovery file by exact DOI or PMID. This intersection helps explain why the topic searches matter. A survey may report an ADHD subgroup deep in the article. A US government resource may have neither identifier. The search, screening and extraction totals describe overlapping sets and cannot be added together.
 
-The 136 extraction rows include 29 directly about adults with both conditions, representing 23 distinct sources. Other rows cover mixed groups (22), autism populations (26), ADHD populations (10), trait measures (8), children (6), research syntheses (11), guidance or practical resources (19), and trial registers (5). All of these labels describe the material being cited. The design field distinguishes an interview, personal perspective, study without a control group or trial.
+The 138 extraction rows include 31 directly about adults with both conditions, representing 25 distinct sources. Other rows cover mixed groups (22), autism populations (26), ADHD populations (10), trait measures (8), children (6), research syntheses (11), guidance or practical resources (19), and trial registers (5). All of these labels describe the material being cited. The design field distinguishes an interview, personal perspective, study without a control group or trial.
 
 ## Limits and next research questions
 

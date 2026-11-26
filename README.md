@@ -30,12 +30,12 @@ Burnout poses a different question. People interviewed about exhaustion describe
 
 ## Check the evidence
 
-The ten topic chapters and comparison of published reviews draw on **126 distinct sources**. Of these, **23 report something directly about adults identified with both conditions**, including interviews, surveys, health records and a first-person account. The evidence table has 136 rows because a source can inform more than one topic.
+The ten topic chapters and comparison of published reviews draw on **128 distinct sources**. Of these, **25 report findings or experiences specific to adults identified with both conditions**, including interviews, surveys, health records and a first-person account. The evidence table has 138 rows because a source can inform more than one topic.
 
 - **[Evidence table](data/evidence.csv).** Each row gives a finding, population, study design and limitation. Use the topic and scope columns to find studies that reported a separate result for adults with both conditions.
 - **[Reference library](data/references.csv).** Find a paper or an official resource once, even when several chapters use it. [Download citations for Zotero or another reference manager](data/references.ris).
 - **[Discovery bibliography](data/discovery.csv).** Three Europe PMC searches returned 1,144 distinct records after deduplication, including 455 first published in 2024 or later. This broad reading queue contains material outside the manual's scope. [Exact queries, counts and rerun instructions](methods/search.md)
-- **[Every decision for the word AuDHD](methods/term-screen.md).** A separate exact-term search found 23 records. Nine met this small screen's inclusion criteria. Two pairs of the nine reports drew on shared participants. [Screening log](data/audhd-term-screen.csv)
+- **[Screening decisions](methods/title-screen.md).** Every one of the 159 adult-title hits received a decision and a reason. A separate search for *AuDHD* found 23 records. Four records appeared in both screens, giving **178 distinct records screened**. [Title decisions](data/title-screen.csv) and [AuDHD-term decisions](methods/term-screen.md)
 - **[How the review was done](methods/review.md).** The population labels, inclusion decisions and limits explain what each finding supports. A separate [comparison of published reviews](review/research-syntheses.md) explains why sample size, age and the outcome measured can change the answer.
 
 This is the research edition of a manual in development. It includes AI-assisted evidence extraction and source checks. Independent clinical and community review of the handbook is still pending.
