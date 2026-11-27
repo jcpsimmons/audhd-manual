@@ -14,7 +14,7 @@ The API returned all 23 hits on one page, up to a requested limit of 1,000. The 
 
 ## How records were read
 
-One AI reviewer examined all 23 titles and all 20 available abstracts. For the three records without an indexed abstract, the reviewer opened the published material. These were a [conference abstract](https://doi.org/10.1192/j.eurpsy.2026.10751), a [book review](https://doi.org/10.3399/bjgp25x742833) and a [first-person essay](https://doi.org/10.1089/aut.2024.0074). Other methods sections or companion papers were consulted when needed to identify the study population or shared samples. Each CSV row records the material used. Every record could be classified. Some extraction details remain open, including the size of the AuDHD subgroup in the [intuitive eating study](https://doi.org/10.1016/j.bodyim.2026.102140).
+The screen covered all 23 titles and all 20 available abstracts. For the three records without an indexed abstract, the decision came from the published material. These were a [conference abstract](https://doi.org/10.1192/j.eurpsy.2026.10751), a [book review](https://doi.org/10.3399/bjgp25x742833) and a [first-person essay](https://doi.org/10.1089/aut.2024.0074). Other methods sections or companion papers were consulted when needed to identify the study population or shared samples. Each CSV row records the material used. Every record could be classified. Some extraction details remain open, including the size of the AuDHD subgroup in the [intuitive eating study](https://doi.org/10.1016/j.bodyim.2026.102140).
 
 | Decision | Records | Rule applied |
 | --- | ---: | --- |

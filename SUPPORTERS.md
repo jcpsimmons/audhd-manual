@@ -11,6 +11,8 @@ Ask, **"Would you like company, help with one step, or some space?"** Give the p
 
 **Ask what the task cost afterward.** A person can finish a shopping trip and lose the rest of the afternoon to recovery. Later, ask "What would make the next trip easier?" A smaller errand, a changed environment or taking the errand off their list may be more helpful than another reminder.
 
+If the person asks for crisis support, you can open the manual's [urgent help page for the US](MANUAL.md#urgent-help-in-the-us) together.
+
 **Where these options come from.** In a Canadian study, eight autistic adults with intellectual disabilities communicated preferences through speech, gestures, vocalizations and shared activities. Researchers described an occasion when they kept offering choices after a participant had already made one. A UK study of public spaces found that autistic adults cared about being able to predict the setting, adjust it or recover afterward. These studies offer reasons to ask and listen. They did not test these scripts as an AuDHD intervention. [Decision-making study](https://doi.org/10.1177/13623613241254432) and [public spaces study](https://doi.org/10.1089/aut.2022.0024)
 
 [Burnout and overload](review/topics/burnout.md) · [Communication and support needs](review/topics/whose-experience.md) · [Getting care in the US](review/topics/accessing-care.md)

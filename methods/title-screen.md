@@ -13,9 +13,9 @@
 
 The November 26, 2026 search produced 159 records with `title` in the `query_ids` field of the [discovery CSV](../data/discovery.csv). The same Europe PMC query requested full citation and abstract metadata. It returned 159 records, 150 with indexed abstracts. The [machine-readable log](../data/search-log.json) preserves the search dates and the exact query under `queries.title.query`. Historical terms such as *Asperger* were included.
 
-Four AI reviewers received disjoint batches of 40, 40, 40 and 39 records in the order of the discovery file. Each read the records and assigned one decision with a short reason. The decision-basis column records the most informative material used. Reviewers based 123 decisions on the title and abstract, 22 on full text and 14 on a publisher record. At integration, a clinical neuropsychological study was classified as context because its outcomes were test scores. No everyday or treatment outcome was measured. [Study record](https://pubmed.ncbi.nlm.nih.gov/20537859/)
+Screening covered four batches of 40, 40, 40 and 39 records in the order of the discovery file. Each record has one decision and a short reason. The decision-basis column identifies the source for each judgment. Of the 159 decisions, 123 drew on the title and abstract, 22 on full text and 14 on a publisher record. One clinical neuropsychological study counted as context because it measured test scores. The study reported no everyday or treatment outcome. [Study record](https://pubmed.ncbi.nlm.nih.gov/20537859/)
 
-The four reviewers did not independently review the same records. The decisions are first-pass judgments and an invitation to inspect the sources. For example, a case report can identify an experience worth studying, but it cannot estimate how frequently a treatment helps. A study with an adult subgroup can still combine that subgroup's outcomes with adolescents' outcomes. Each decision is limited to what the row describes.
+These are first-pass judgments. There was no independent second screen. For example, a case report can identify an experience worth studying, but it cannot estimate how frequently a treatment helps. A study with an adult subgroup can still combine that subgroup's outcomes with adolescents' outcomes. Each decision is limited to what the row describes.
 
 ## How the three files overlap
 
