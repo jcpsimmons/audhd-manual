@@ -2,17 +2,17 @@
 
 A practical manual for adults with autism and ADHD, and the people they choose to involve.
 
-By [Dr. Josh C. Simmons](https://drjoshcsimmons.com)
+By [Dr. Josh C. Simmons](https://drjoshcsimmons.com) · [@drjoshcsimmons on X](https://x.com/drjoshcsimmons)
 
 ## Find your page
 
-**Pick the line that sounds like today.** Each chapter opens with one thing you can try. Stop there if you have what you need. The examples and research can wait.
+**Open the line that sounds like today.** Each chapter starts with a **Try this now** box. You can read just that box and stop.
 
 **Everyday life**
 
 - [I know what I need to do, but I can't start.](#1-starting-and-switching)
-- [I keep missing meals, or the room is too much.](#2-food-and-sensory-needs)
-- [I'm overloaded, or I have nothing left after work.](#3-overload-and-burnout)
+- [I miss meals, or smells and textures make eating hard.](#2-food-and-sensory-needs)
+- [The room is too much, or I have nothing left after work.](#3-overload-and-burnout)
 - [My sleep or energy is getting in the way.](#4-sleep-and-energy)
 
 **Care and other people**
@@ -32,13 +32,16 @@ The author holds a non-medical PhD in music and technology. Independent clinical
 
 ### When the reminder keeps firing
 
-Say the bill is open and you can't remember the password. Another alert saying "pay bill" sends you back to the same screen. Change it to "request a password reset." If you get interrupted, leave yourself a note like "Reset requested. Open the email."
+The bill is open, but you can't sign in. Your reminder still says "Pay bill."
+
+1. Rename the reminder "Request a password reset." You can stop here.
+2. After you request the reset, change the reminder to "Open the reset email."
 
 **If the next step is clear and you still can't start.** Ask someone, "Will you sit with me while I make this call? I'll do the talking." If being watched feels worse, ask them to find the number and give you some privacy.
 
 ### When you want a routine and also want some choice
 
-Keep the part that helps you find your way in. When you put down your keys, put tomorrow's bus pass beside them. Or open your mail at the same spot each time and choose whether today is a day to handle one item or just find its due date. The routine can end there. [Adults describing routines and competing needs](https://doi.org/10.1177/13634593251336163)
+When you put down your keys, put tomorrow's bus pass beside them. That can be the whole routine. If it's mail you want to deal with, try opening it in the same spot each time. One day you might pay a bill. Another day, finding the due date is enough. [Adults describing routines and competing needs](https://doi.org/10.1177/13634593251336163)
 
 **What the research says.** Autistic adults in focus groups described getting stuck. Some welcomed a prompt. Others felt pressured. In adults who still had ADHD symptoms while taking medication, a therapy program that included breaking tasks into steps reduced symptoms more than relaxation and education. The trial tested the whole program and reported no separate AuDHD result. [Autistic adults' accounts](https://doi.org/10.3389/fpsyg.2021.631596) and [adult ADHD trial](https://doi.org/10.1001/jama.2010.1192)
 
@@ -60,13 +63,13 @@ Sensory needs can change during an activity. Perhaps you enjoy the radio while c
 
 ## 3. Overload and burnout
 
-**Try this now.** If a room feels like too much, reduce one demand you can control. You could turn off a sound, pause a conversation or step somewhere quieter. Company can still be welcome when talking is hard.
+**Try this now.** Turn down one sound that's bothering you, if you can. In a shared room, moving to a quieter spot may be easier. If talking is hard, you can show someone the words "I need a quiet minute."
 
-**When to get help.** If fatigue persists for weeks, or a new loss of function gets in the way of basic needs, contact a clinician. Describe what you used to be able to do and what has changed. Sleep problems, depression, anemia and medication effects can also cause fatigue. [MedlinePlus on fatigue](https://medlineplus.gov/fatigue.html) · [Urgent help in the US](#urgent-help-in-the-us)
+**When to get help.** If fatigue lasts for weeks, or something basic like getting a meal has become hard to manage, contact a clinician. Tell them what you could do before and what's changed. Sleep problems, depression, anemia and medication effects can also cause fatigue. [MedlinePlus on fatigue](https://medlineplus.gov/fatigue.html) · [Urgent help in the US](#urgent-help-in-the-us)
 
 ### When answering is too much
 
-At a calmer time, agree on a text, gesture or signal for "I need space." Decide whether you'd like the other person to stay nearby and how they should check back. At a day program, you might show a staff member that signal so they can help you reach the quiet room without asking more questions. [Autistic adults' accounts of shutdown](https://doi.org/10.1089/aut.2024.0193)
+When things are calmer, save a message you can show someone or agree on a gesture. If you want company, try "Please sit with me. We can talk later." If you want space, try "I'd like to be alone. Please text me after lunch." At a day program, your signal could mean "Please help me get to the quiet room without asking more questions." [Autistic adults' accounts of shutdown](https://doi.org/10.1089/aut.2024.0193)
 
 ### When your usual abilities feel out of reach for longer
 
@@ -112,17 +115,21 @@ If the phone menu stops you from booking, see if there's a patient portal or ask
 
 ## 6. Getting care
 
-**Try this now.** Start your appointment notes with "I want help with ___." If you're already receiving care, name what's changed and what's still difficult. "I can follow the meeting now. The lights still give me a headache."
+**Try this now.** Save one sentence for your appointment. "I want help with ___." If you're already receiving care, you might say, "I can follow the meeting now. The lights still give me a headache."
 
 ### Getting assessed in the US
 
-Ask a primary care or mental health clinician, "Do you evaluate adults for both ADHD and autism? If you assess only one, who can assess the other?" Bring one current example and any childhood history you have. If a parent is unavailable or involving them would be unsafe, ask what other sources the assessor accepts. If cost is a barrier, federally supported health centers offer primary care on a sliding fee scale. Ask what adult evaluations they can arrange and whether there are separate specialist fees. [NIMH on ADHD](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know), [NIMH on autism assessment](https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder) and [US health center locator](https://findahealthcenter.hrsa.gov/)
+- **To find an assessor.** Ask a primary care or mental health clinician, "Do you assess adults for both ADHD and autism? If you assess only one, who can assess the other?"
+- **Before the visit.** Bring one example from your life now and any childhood history you have. If a parent is unavailable or involving them would be unsafe, ask what other sources the assessor accepts. [NIMH on ADHD](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) · [NIMH on autism assessment](https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder)
+- **If cost is a barrier.** Federally supported health centers offer primary care on a sliding fee scale. Ask, "Can you arrange an adult assessment? Would I pay a separate specialist fee?" [US health center locator](https://findahealthcenter.hrsa.gov/)
 
 **Make the visit easier to use.** You can send a request in advance, such as "Please ask me one question at a time and wait while I type." If a support worker comes with you, decide what you want them to do. They might write down who will follow up while you answer the clinician. The AASPIRE toolkit has a worksheet you can fill out before the visit. [AASPIRE healthcare toolkit](https://researchautism.org/healthcaretoolkit/) · [US guidance on accessible communication](https://www.ada.gov/resources/effective-communication/)
 
 ### Choosing what counts as improvement
 
-ADHD treatment options include medication and psychotherapy. With your prescriber, choose an everyday goal, such as following a conversation over dinner. Describe your usual sleep and appetite. England's NICE guidance calls for slower dose adjustments and more frequent checks when autism co-occurs. Ask when your team will check your weight, pulse and blood pressure, and which side effects to report. Plan any dose changes with your prescriber. [NIMH on ADHD](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) and [England's NICE monitoring guidance](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations)
+Medication and psychotherapy are options for ADHD. If you take ADHD medication or are considering it, bring one goal to your prescriber. "I'd like to follow a conversation over dinner." Tell them about your usual sleep and appetite. [NIMH on ADHD](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know)
+
+England's NICE guidance advises prescribers to adjust doses more slowly and check in more often when someone with ADHD is also autistic. You can ask, "When will we check my weight, pulse and blood pressure? Which side effects should I report?" Plan dose changes with your prescriber. [England's NICE monitoring guidance](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations)
 
 **What the research says.** In a Dutch clinic, ADHD symptom scores fell by about a quarter on average in 60 adults with both diagnoses who took ADHD medication. Researchers excluded about four in five clinic records, most often because information was missing. Without an untreated group, the study can't tell how much improvement came from medication. [Dutch medication study](https://doi.org/10.1177/1087054719866255)
 
@@ -174,13 +181,13 @@ If the person asks for crisis support, you can open [Urgent help in the US](#urg
 
 ## Make a plan you can keep
 
-**Try this now.** Save one sentence you want to find the next time something gets hard. Use a note, a photo or a voice recording. If a supporter keeps it, decide together when they should bring it up.
+**Try this now.** Save this sentence in a note or voice recording. "When ___ happens, I'd like ___." You can also take a photo of this page.
 
-**An example.** "When I get interrupted filling out a form, leave it open at the last box. Ask before sitting down to help."
+**An example.** "When I get interrupted filling out a form, I'd like to leave it open at the last box."
 
-**Your version.** "When ___ happens, I'd like ___. If someone is helping, please ___."
+**If someone is helping.** You can add one request. "Please ask before sitting down to help." If they keep the plan for you, agree on when you'd like them to bring it up.
 
-After you try it, ask one question that matters to you. Did you get to eat? Could you find your place again? Did you still have energy to see your friend? If the change adds another job or reminder you dread, you can drop it. If it helps, save the one detail that made it work.
+After you try the plan once, ask one question that matters to you. For the form, that could be "Could I find my place again?" If something helped, save that detail. You can drop a change that adds a chore you dread.
 
 ## About the evidence
 
@@ -194,6 +201,6 @@ A trial can test a program. An interview can explain why someone wanted a change
 
 ## About the author
 
-Dr. Josh C. Simmons writes about technology and creative work. He earned his PhD in Integrated Composition, Improvisation, and Technology at the University of California, Irvine, where he studied how musicians use virtual reality. [drjoshcsimmons.com](https://drjoshcsimmons.com) · [UC Irvine dissertation](https://escholarship.org/uc/item/72b184qj)
+Dr. Josh C. Simmons writes about technology and creative work. He earned his PhD in Integrated Composition, Improvisation, and Technology at the University of California, Irvine, where he studied how musicians use virtual reality. [drjoshcsimmons.com](https://drjoshcsimmons.com) · [@drjoshcsimmons on X](https://x.com/drjoshcsimmons)
 
 [Back to the chapter menu](#find-your-page)

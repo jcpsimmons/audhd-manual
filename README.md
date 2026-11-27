@@ -1,6 +1,6 @@
 # Living with AuDHD
 
-By [Dr. Josh C. Simmons](https://drjoshcsimmons.com) · [About the author](MANUAL.md#about-the-author)
+By [Dr. Josh C. Simmons](https://drjoshcsimmons.com) · [@drjoshcsimmons on X](https://x.com/drjoshcsimmons) · [About the author](MANUAL.md#about-the-author)
 
 **[Download the digital manual (PDF)](https://raw.githubusercontent.com/jcpsimmons/audhd-manual/master/AuDHD-manual.pdf)** or **[read the reflowable text edition](MANUAL.md)**. Pick a situation like "I can't start" or "I'm overloaded" to jump straight to one thing you can try.
 
